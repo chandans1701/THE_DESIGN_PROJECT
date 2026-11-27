@@ -1,0 +1,511 @@
+{
+  "_note": "Keys must match model labels. 63 signs (Adjectives, Pronouns, Greetings, People) for isl_training/runs/isl_all9. Kannada must be reviewed by a native speaker.",
+  "signs": {
+    "HELLO": {
+      "en": "hello",
+      "kn": "ನಮಸ್ಕಾರ"
+    },
+    "THANK_YOU": {
+      "en": "thank you",
+      "kn": "ಧನ್ಯವಾದಗಳು"
+    },
+    "YES": {
+      "en": "yes",
+      "kn": "ಹೌದು"
+    },
+    "NO": {
+      "en": "no",
+      "kn": "ಇಲ್ಲ"
+    },
+    "PLEASE": {
+      "en": "please",
+      "kn": "ದಯವಿಟ್ಟು"
+    },
+    "SORRY": {
+      "en": "sorry",
+      "kn": "ಕ್ಷಮಿಸಿ"
+    },
+    "HELP": {
+      "en": "help",
+      "kn": "ಸಹಾಯ"
+    },
+    "WATER": {
+      "en": "water",
+      "kn": "ನೀರು"
+    },
+    "FOOD": {
+      "en": "food",
+      "kn": "ಊಟ"
+    },
+    "I": {
+      "en": "I",
+      "kn": "ನಾನು"
+    },
+    "YOU": {
+      "en": "you",
+      "kn": "ನೀವು"
+    },
+    "NAME": {
+      "en": "name",
+      "kn": "ಹೆಸರು"
+    },
+    "GOOD": {
+      "en": "good",
+      "kn": "ಒಳ್ಳೆಯದು"
+    },
+    "HOME": {
+      "en": "home",
+      "kn": "ಮನೆ"
+    },
+    "DOCTOR": {
+      "en": "doctor",
+      "kn": "ವೈದ್ಯರು"
+    },
+    "FRIEND": {
+      "en": "friend",
+      "kn": "ಸ್ನೇಹಿತ"
+    },
+    "FAMILY": {
+      "en": "family",
+      "kn": "ಕುಟುಂಬ"
+    },
+    "SCHOOL": {
+      "en": "school",
+      "kn": "ಶಾಲೆ"
+    },
+    "WHAT": {
+      "en": "what",
+      "kn": "ಏನು"
+    },
+    "WHERE": {
+      "en": "where",
+      "kn": "ಎಲ್ಲಿ"
+    },
+    "HOW": {
+      "en": "how",
+      "kn": "ಹೇಗೆ"
+    },
+    "NEED": {
+      "en": "need",
+      "kn": "ಬೇಕು"
+    },
+    "LOUD": {
+      "en": "loud",
+      "kn": "ಜೋರಾದ"
+    },
+    "QUIET": {
+      "en": "quiet",
+      "kn": "ಶಾಂತ"
+    },
+    "HAPPY": {
+      "en": "happy",
+      "kn": "ಸಂತೋಷ"
+    },
+    "SAD": {
+      "en": "sad",
+      "kn": "ದುಃಖ"
+    },
+    "BEAUTIFUL": {
+      "en": "beautiful",
+      "kn": "ಸುಂದರ"
+    },
+    "UGLY": {
+      "en": "ugly",
+      "kn": "ಕುರೂಪ"
+    },
+    "DEAF": {
+      "en": "deaf",
+      "kn": "ಕಿವುಡ"
+    },
+    "BLIND": {
+      "en": "blind",
+      "kn": "ಕುರುಡ"
+    },
+    "NICE": {
+      "en": "nice",
+      "kn": "ಚೆನ್ನಾದ"
+    },
+    "MEAN": {
+      "en": "mean",
+      "kn": "ಕೆಟ್ಟ ಸ್ವಭಾವದ"
+    },
+    "RICH": {
+      "en": "rich",
+      "kn": "ಶ್ರೀಮಂತ"
+    },
+    "POOR": {
+      "en": "poor",
+      "kn": "ಬಡ"
+    },
+    "THICK": {
+      "en": "thick",
+      "kn": "ದಪ್ಪ"
+    },
+    "THIN": {
+      "en": "thin",
+      "kn": "ತೆಳುವಾದ"
+    },
+    "EXPENSIVE": {
+      "en": "expensive",
+      "kn": "ದುಬಾರಿ"
+    },
+    "CHEAP": {
+      "en": "cheap",
+      "kn": "ಅಗ್ಗದ"
+    },
+    "FLAT": {
+      "en": "flat",
+      "kn": "ಚಪ್ಪಟೆ"
+    },
+    "CURVED": {
+      "en": "curved",
+      "kn": "ಬಾಗಿದ"
+    },
+    "MALE": {
+      "en": "male",
+      "kn": "ಗಂಡು"
+    },
+    "FEMALE": {
+      "en": "female",
+      "kn": "ಹೆಣ್ಣು"
+    },
+    "TIGHT": {
+      "en": "tight",
+      "kn": "ಬಿಗಿಯಾದ"
+    },
+    "LOOSE": {
+      "en": "loose",
+      "kn": "ಸಡಿಲ"
+    },
+    "HIGH": {
+      "en": "high",
+      "kn": "ಎತ್ತರದ"
+    },
+    "LOW": {
+      "en": "low",
+      "kn": "ತಗ್ಗಾದ"
+    },
+    "SOFT": {
+      "en": "soft",
+      "kn": "ಮೃದು"
+    },
+    "HARD": {
+      "en": "hard",
+      "kn": "ಗಟ್ಟಿ"
+    },
+    "DEEP": {
+      "en": "deep",
+      "kn": "ಆಳವಾದ"
+    },
+    "SHALLOW": {
+      "en": "shallow",
+      "kn": "ಆಳವಿಲ್ಲದ"
+    },
+    "CLEAN": {
+      "en": "clean",
+      "kn": "ಸ್ವಚ್ಛ"
+    },
+    "DIRTY": {
+      "en": "dirty",
+      "kn": "ಕೊಳಕು"
+    },
+    "STRONG": {
+      "en": "strong",
+      "kn": "ಬಲವಾದ"
+    },
+    "WEAK": {
+      "en": "weak",
+      "kn": "ದುರ್ಬಲ"
+    },
+    "DEAD": {
+      "en": "dead",
+      "kn": "ಸತ್ತ"
+    },
+    "ALIVE": {
+      "en": "alive",
+      "kn": "ಜೀವಂತ"
+    },
+    "HEAVY": {
+      "en": "heavy",
+      "kn": "ಭಾರವಾದ"
+    },
+    "LIGHT": {
+      "en": "light",
+      "kn": "ಹಗುರವಾದ"
+    },
+    "FAMOUS": {
+      "en": "famous",
+      "kn": "ಪ್ರಸಿದ್ಧ"
+    },
+    "LONG": {
+      "en": "long",
+      "kn": "ಉದ್ದವಾದ"
+    },
+    "SHORT": {
+      "en": "short",
+      "kn": "ಗಿಡ್ಡ"
+    },
+    "TALL": {
+      "en": "tall",
+      "kn": "ಎತ್ತರವಾದ"
+    },
+    "WIDE": {
+      "en": "wide",
+      "kn": "ಅಗಲವಾದ"
+    },
+    "HE": {
+      "en": "he",
+      "kn": "ಅವನು"
+    },
+    "SHE": {
+      "en": "she",
+      "kn": "ಅವಳು"
+    },
+    "IT": {
+      "en": "it",
+      "kn": "ಅದು"
+    },
+    "WE": {
+      "en": "we",
+      "kn": "ನಾವು"
+    },
+    "YOU_PLURAL": {
+      "en": "you (plural)",
+      "kn": "ನೀವೆಲ್ಲರೂ"
+    },
+    "THEY": {
+      "en": "they",
+      "kn": "ಅವರು"
+    },
+    "HOW_ARE_YOU": {
+      "en": "how are you",
+      "kn": "ಹೇಗಿದ್ದೀರಿ"
+    },
+    "ALRIGHT": {
+      "en": "alright",
+      "kn": "ಸರಿ"
+    },
+    "GOOD_MORNING": {
+      "en": "good morning",
+      "kn": "ಶುಭೋದಯ"
+    },
+    "GOOD_AFTERNOON": {
+      "en": "good afternoon",
+      "kn": "ಶುಭ ಮಧ್ಯಾಹ್ನ"
+    },
+    "GOOD_EVENING": {
+      "en": "good evening",
+      "kn": "ಶುಭ ಸಂಜೆ"
+    },
+    "GOOD_NIGHT": {
+      "en": "good night",
+      "kn": "ಶುಭ ರಾತ್ರಿ"
+    },
+    "PLEASED": {
+      "en": "pleased",
+      "kn": "ಸಂತಸವಾಯಿತು"
+    },
+    "SON": {
+      "en": "son",
+      "kn": "ಮಗ"
+    },
+    "DAUGHTER": {
+      "en": "daughter",
+      "kn": "ಮಗಳು"
+    },
+    "MOTHER": {
+      "en": "mother",
+      "kn": "ತಾಯಿ"
+    },
+    "FATHER": {
+      "en": "father",
+      "kn": "ತಂದೆ"
+    },
+    "PARENT": {
+      "en": "parent",
+      "kn": "ಪೋಷಕರು"
+    }
+  },
+  "phrases": [
+    {
+      "signs": [
+        "HELLO"
+      ],
+      "en": "Hello.",
+      "kn": "ನಮಸ್ಕಾರ."
+    },
+    {
+      "signs": [
+        "THANK_YOU"
+      ],
+      "en": "Thank you.",
+      "kn": "ಧನ್ಯವಾದಗಳು."
+    },
+    {
+      "signs": [
+        "I",
+        "NEED",
+        "WATER"
+      ],
+      "en": "I need water.",
+      "kn": "ನನಗೆ ನೀರು ಬೇಕು."
+    },
+    {
+      "signs": [
+        "I",
+        "NEED",
+        "HELP"
+      ],
+      "en": "I need help.",
+      "kn": "ನನಗೆ ಸಹಾಯ ಬೇಕು."
+    },
+    {
+      "signs": [
+        "I",
+        "NEED",
+        "FOOD"
+      ],
+      "en": "I need food.",
+      "kn": "ನನಗೆ ಊಟ ಬೇಕು."
+    },
+    {
+      "signs": [
+        "I",
+        "NEED",
+        "DOCTOR"
+      ],
+      "en": "I need a doctor.",
+      "kn": "ನನಗೆ ವೈದ್ಯರು ಬೇಕು."
+    },
+    {
+      "signs": [
+        "HOW",
+        "YOU"
+      ],
+      "en": "How are you?",
+      "kn": "ನೀವು ಹೇಗಿದ್ದೀರಿ?"
+    },
+    {
+      "signs": [
+        "WHAT",
+        "YOU",
+        "NAME"
+      ],
+      "en": "What is your name?",
+      "kn": "ನಿಮ್ಮ ಹೆಸರು ಏನು?"
+    },
+    {
+      "signs": [
+        "WHERE",
+        "HOME"
+      ],
+      "en": "Where is home?",
+      "kn": "ಮನೆ ಎಲ್ಲಿದೆ?"
+    },
+    {
+      "signs": [
+        "HOW_ARE_YOU"
+      ],
+      "en": "How are you?",
+      "kn": "ನೀವು ಹೇಗಿದ್ದೀರಿ?"
+    },
+    {
+      "signs": [
+        "HELLO",
+        "HOW_ARE_YOU"
+      ],
+      "en": "Hello, how are you?",
+      "kn": "ನಮಸ್ಕಾರ, ನೀವು ಹೇಗಿದ್ದೀರಿ?"
+    },
+    {
+      "signs": [
+        "GOOD_MORNING"
+      ],
+      "en": "Good morning.",
+      "kn": "ಶುಭೋದಯ."
+    },
+    {
+      "signs": [
+        "GOOD_AFTERNOON"
+      ],
+      "en": "Good afternoon.",
+      "kn": "ಶುಭ ಮಧ್ಯಾಹ್ನ."
+    },
+    {
+      "signs": [
+        "GOOD_EVENING"
+      ],
+      "en": "Good evening.",
+      "kn": "ಶುಭ ಸಂಜೆ."
+    },
+    {
+      "signs": [
+        "GOOD_NIGHT"
+      ],
+      "en": "Good night.",
+      "kn": "ಶುಭ ರಾತ್ರಿ."
+    },
+    {
+      "signs": [
+        "ALRIGHT"
+      ],
+      "en": "Alright.",
+      "kn": "ಸರಿ."
+    },
+    {
+      "signs": [
+        "PLEASED"
+      ],
+      "en": "Pleased to meet you.",
+      "kn": "ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿ ಸಂತಸವಾಯಿತು."
+    },
+    {
+      "signs": [
+        "I",
+        "HAPPY"
+      ],
+      "en": "I am happy.",
+      "kn": "ನಾನು ಸಂತೋಷವಾಗಿದ್ದೇನೆ."
+    },
+    {
+      "signs": [
+        "I",
+        "SAD"
+      ],
+      "en": "I am sad.",
+      "kn": "ನನಗೆ ದುಃಖವಾಗಿದೆ."
+    },
+    {
+      "signs": [
+        "I",
+        "DEAF"
+      ],
+      "en": "I am deaf.",
+      "kn": "ನಾನು ಕಿವುಡ."
+    },
+    {
+      "signs": [
+        "MOTHER",
+        "HAPPY"
+      ],
+      "en": "Mother is happy.",
+      "kn": "ತಾಯಿ ಸಂತೋಷವಾಗಿದ್ದಾರೆ."
+    },
+    {
+      "signs": [
+        "THANK_YOU",
+        "MOTHER"
+      ],
+      "en": "Thank you, mother.",
+      "kn": "ಧನ್ಯವಾದಗಳು, ಅಮ್ಮ."
+    },
+    {
+      "signs": [
+        "THANK_YOU",
+        "FATHER"
+      ],
+      "en": "Thank you, father.",
+      "kn": "ಧನ್ಯವಾದಗಳು, ಅಪ್ಪ."
+    }
+  ]
+}

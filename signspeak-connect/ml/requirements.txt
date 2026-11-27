@@ -1,0 +1,4 @@
+-r ../backend/requirements.txt
+opencv-python>=4.8
+mediapipe>=0.10.9
+pandas>=2.0

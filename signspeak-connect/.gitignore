@@ -1,0 +1,14 @@
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.local
+backend/data/history.db
+.pytest_cache/
+# Trained models and recorded data are yours to keep; remove these lines to commit them
+backend/models/*.joblib
+backend/models/*.meta.json
+ml/dataset/*.csv
