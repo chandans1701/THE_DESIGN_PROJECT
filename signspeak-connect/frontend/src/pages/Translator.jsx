@@ -171,7 +171,7 @@ export default function Translator() {
   ];
 
   return (
-    <div className="tr-page">
+    <div className={`tr-page${settings.reducedMotion ? '' : ' tr-enter'}`}>
       <a className="skip" href="#workspace">Skip to translator</a>
       <Navbar active="translator" onTranslator />
       <main id="workspace" className="tr-main">

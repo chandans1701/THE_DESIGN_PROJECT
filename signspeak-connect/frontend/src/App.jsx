@@ -12,6 +12,6 @@ export default function App() {
     window.addEventListener('hashchange', f);
     return () => window.removeEventListener('hashchange', f);
   }, []);
-  useEffect(() => { if (page === 'translator') window.scrollTo(0, 0); }, [page]);
+  useEffect(() => { if (page === 'translator') window.scrollTo({ top: 0, behavior: 'instant' }); }, [page]);
   return <SettingsProvider>{page === 'translator' ? <Translator /> : <Landing />}</SettingsProvider>;
 }

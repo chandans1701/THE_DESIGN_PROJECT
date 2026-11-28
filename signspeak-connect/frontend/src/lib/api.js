@@ -25,6 +25,7 @@ async function request(path, { method = 'GET', body, signal, timeout = 8000 } = 
 }
 
 export const api = {
+  vocabulary: (signal) => request('/api/vocabulary', { signal, timeout: 4000 }),
   health: () => request('/api/health', { timeout: 4000 }),
   reloadModel: () => request('/api/model/reload', { method: 'POST' }),
   predict: (hands, aspect) => request('/api/predict', { method: 'POST', body: { hands, aspect }, timeout: 3000 }),

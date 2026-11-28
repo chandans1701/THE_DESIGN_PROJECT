@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import Navbar from '../components/Navbar.jsx';
 import Footer from '../components/Footer.jsx';
-import FloatingHandScene from '../components/landing/FloatingHandScene.jsx';
+import LandingMotion from '../components/landing/LandingMotion.jsx';
 import StoryChapters from '../components/landing/StoryChapters.jsx';
+import VocabularyGallery from '../components/landing/VocabularyGallery.jsx';
 import TechnologyPipeline from '../components/landing/TechnologyPipeline.jsx';
 import FeatureGrid from '../components/landing/FeatureGrid.jsx';
 import AboutSection from '../components/landing/AboutSection.jsx';
@@ -21,12 +22,29 @@ export default function Landing() {
     const ro = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
     document.querySelectorAll('.rise').forEach((el) => ro.observe(el));
     const cleanups = [];
-    if (window.matchMedia('(pointer:fine)').matches && !settings.reducedMotion) {
+    const fine = window.matchMedia('(hover: hover) and (pointer: fine)');
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (!settings.reducedMotion) {
       document.querySelectorAll('.magnetic').forEach((b) => {
-        const m = (e) => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.18}px,${(e.clientY - r.top - r.height / 2) * 0.28}px)`; };
-        const l = () => { b.style.transform = ''; };
-        b.addEventListener('mousemove', m); b.addEventListener('mouseleave', l);
-        cleanups.push(() => { b.removeEventListener('mousemove', m); b.removeEventListener('mouseleave', l); });
+        const reset = () => { b.style.transform = ''; };
+        const move = (event) => {
+          if (!fine.matches || motion.matches || event.pointerType !== 'mouse' || b.matches(':focus-visible')) return reset();
+          const rect = b.getBoundingClientRect();
+          const x = (event.clientX - rect.left) / rect.width - .5;
+          const y = (event.clientY - rect.top) / rect.height - .5;
+          b.style.transform = `translate(${x * 9}px, ${y * 6}px)`;
+        };
+        b.addEventListener('pointermove', move, { passive: true });
+        b.addEventListener('pointerleave', reset);
+        b.addEventListener('focus', reset);
+        motion.addEventListener('change', reset);
+        cleanups.push(() => {
+          b.removeEventListener('pointermove', move);
+          b.removeEventListener('pointerleave', reset);
+          b.removeEventListener('focus', reset);
+          motion.removeEventListener('change', reset);
+          reset();
+        });
       });
     }
     return () => { io.disconnect(); ro.disconnect(); cleanups.forEach((f) => f()); };
@@ -40,26 +58,31 @@ export default function Landing() {
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
-      <FloatingHandScene reduced={settings.reducedMotion} />
+
+      <LandingMotion reduced={settings.reducedMotion} />
       <Navbar active={active} />
       <main id="main">
         <section className="hero" id="home" aria-labelledby="hero-title">
-          <div className="wrap">
-            <div className="eyebrow">AI-POWERED SIGN LANGUAGE TRANSLATION</div>
-            <h1 id="hero-title">Every Gesture.<br /><span className="cy">A Voice.</span></h1>
-            <p className="lede">Bridging communication barriers through intelligent, real-time sign language translation.</p>
-            <div className="cta-row">
-              <a className="btn btn-primary magnetic" href="#/translator">Start Translating</a>
-              <a className="btn btn-ghost" href="#technology">Explore Technology</a>
+          <div className="wrap hero-layout">
+            <div className="hero-copy">
+              <div className="hero-label"><span aria-hidden="true" />Indian Sign Language</div>
+              <h1 id="hero-title"><span className="hero-line">Every gesture.</span><br />A voice.</h1>
+              <p className="lede">A little movement. A little understanding.<br />Connect through English and Kannada.</p>
+              <div className="cta-row">
+                <a className="btn btn-primary magnetic" href="#/translator">Open translator <span aria-hidden="true">↗</span></a>
+                <a className="hero-link" href="#how">How it works <span aria-hidden="true">↓</span></a>
+              </div>
+              <p className="hero-footnote">Your camera. Your words. More connection.</p>
             </div>
-            <div className="hero-meta" aria-label="Project scope">
-              <div><b>Input</b>Indian Sign Language</div>
-              <div><b>Output</b>English · <span lang="kn">ಕನ್ನಡ</span></div>
-              <div><b>Delivery</b>Text and speech</div>
+            <div className="hero-art" aria-hidden="true">
+              <div className="hero-light" />
+              <img src="/images/astra-hand-v2.png" alt="" width="1536" height="1024" fetchpriority="high" />
+              <span className="art-caption">An expression of connection</span>
             </div>
           </div>
         </section>
         <StoryChapters />
+        <VocabularyGallery />
         <TechnologyPipeline />
         <FeatureGrid />
         <AboutSection />

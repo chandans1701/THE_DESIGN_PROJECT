@@ -94,3 +94,11 @@ code { font-family: var(--page-mono); font-size: .9em; color: var(--page-ice); }
 .mode-badge { font-family: var(--page-mono); font-size: 11px; letter-spacing: .06em; padding: 3px 10px; border-radius: 999px; }
 .mode-badge.ai { background: var(--page-cyan); color: #000; }
 .mode-badge.off { border: 1px dashed var(--page-ice); color: var(--page-ice); }
+.tr-cam .cam { transform-origin: center; }
+@keyframes open-camera-panel {
+  from { opacity: .55; transform: translateY(8px) scale(.975); clip-path: inset(2.5% 2% round 24px); }
+  to { opacity: 1; transform: none; clip-path: inset(0 round 18px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.reduced) .tr-enter .tr-cam .cam { animation: open-camera-panel .52s cubic-bezier(.2,.8,.22,1) both; }
+}
